@@ -75,7 +75,7 @@ export default function About() {
             IDENTITY_PROFILE
           </span>
           <h2 className="text-3xl md:text-5xl font-black tracking-tight text-white select-none">
-            ABOUT <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-neon to-purple-neon">SYSTEM</span>
+            ABOUT <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-neon to-purple-neon">MYSELF</span>
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-cyan-neon to-purple-neon mt-4 rounded-full" />
         </div>

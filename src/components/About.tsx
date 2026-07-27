@@ -57,7 +57,6 @@ export default function About() {
   const stat1 = useZeroGravity({ bobRange: 8, bobSpeed: 1.2, repelForce: 8, repelRadius: 150 });
   const stat2 = useZeroGravity({ bobRange: 10, bobSpeed: 0.8, repelForce: 10, repelRadius: 150 });
   const stat3 = useZeroGravity({ bobRange: 7, bobSpeed: 1.4, repelForce: 6, repelRadius: 150 });
-  const stat4 = useZeroGravity({ bobRange: 9, bobSpeed: 1.0, repelForce: 9, repelRadius: 150 });
 
   return (
     <section
@@ -183,7 +182,7 @@ export default function About() {
             </div>
 
             {/* Counter Stats Grid */}
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-4">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-4">
               
               {/* Stat 1 */}
               <div
@@ -227,21 +226,6 @@ export default function About() {
                 </h4>
                 <p className="text-gray-500 text-[10px] uppercase tracking-wider font-semibold mt-1">
                   Awards
-                </p>
-              </div>
-
-              {/* Stat 4 */}
-              <div
-                ref={stat4.ref}
-                style={stat4.style}
-                className="glass-panel p-5 rounded-2xl text-center border-gray-800/80 hover:border-purple-neon/30 transition-colors"
-              >
-                <Code2 className="w-5 h-5 mx-auto mb-2 text-purple-neon" />
-                <h4 className="text-3xl font-black text-white font-mono tracking-tight">
-                  <Counter value={200} suffix="+" />
-                </h4>
-                <p className="text-gray-500 text-[10px] uppercase tracking-wider font-semibold mt-1">
-                  DSA Problems
                 </p>
               </div>
 

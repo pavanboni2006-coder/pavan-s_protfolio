@@ -53,7 +53,7 @@ export default function TypingEffect() {
   return (
     <div className="flex items-center min-h-[40px] select-none">
       <h2 className="text-xl md:text-2xl font-mono tracking-tight font-semibold">
-        <span className="text-gray-300">SYSTEM: </span>
+        <span className="text-gray-300">Sir/Madam: </span>
         <span className="text-transparent bg-clip-text bg-gradient-to-r from-cyan-neon via-blue-neon to-purple-neon font-bold glow-text-cyan">
           {currentText}
         </span>

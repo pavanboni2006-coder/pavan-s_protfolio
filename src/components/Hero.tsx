@@ -43,7 +43,8 @@ export default function Hero() {
       id="home"
       className="relative min-h-screen w-full flex items-center justify-center overflow-hidden py-20 px-4 md:px-8 border-b border-gray-900/60"
     >
-      {/* Background is now a clean static gradient theme */}
+      {/* 3D Canvas Background & Cosmic Particle Layer */}
+      <FloatingCanvas />
 
       {/* Grid overlay with radial gradient for depth */}
       <div className="absolute inset-0 space-grid pointer-events-none z-[-2]" />
@@ -60,7 +61,18 @@ export default function Hero() {
           animate="visible"
           className="lg:col-span-7 flex flex-col items-start text-left gap-6"
         >
-          {/* Badge removed */}
+          {/* Neon Status Badge */}
+          <motion.div
+            variants={itemVariants}
+            className="flex items-center gap-2 px-3 py-1 rounded-full border border-cyan-neon/30 bg-cyan-neon/5 text-cyan-neon text-xs font-semibold tracking-widest uppercase select-none glow-cyan"
+          >
+            <Radio className="w-3.5 h-3.5 animate-pulse text-cyan-neon" />
+            <span className="relative flex h-2 w-2 mr-1">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-neon opacity-75"></span>
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-neon"></span>
+            </span>
+            Gravity Engine: ENGAGED
+          </motion.div>
 
           {/* Heading */}
           <motion.div variants={itemVariants} className="space-y-2">

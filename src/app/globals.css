@@ -4,8 +4,8 @@
   --color-cyan-neon: #06b6d4;
   --color-purple-neon: #a855f7;
   --color-blue-neon: #3b82f6;
-  --color-dark-space: #030712;
-  --color-dark-card: rgba(8, 12, 28, 0.45);
+  --color-dark-space: #0b0f19;
+  --color-dark-card: rgba(13, 20, 48, 0.45);
   
   --animate-float: float 7s ease-in-out infinite;
   --animate-float-delayed: float-delayed 9s ease-in-out infinite;
@@ -42,7 +42,7 @@
 
 /* Base Styles overrides */
 :root {
-  --background: #030712;
+  --background: #0b0f19;
   --foreground: #f3f4f6;
   color-scheme: dark;
 }
@@ -60,7 +60,7 @@ html, body {
   width: 8px;
 }
 ::-webkit-scrollbar-track {
-  background: #030712;
+  background: #0b0f19;
 }
 ::-webkit-scrollbar-thumb {
   background: linear-gradient(180deg, #3b82f6, #a855f7);
@@ -79,12 +79,12 @@ html, body {
 }
 
 .radial-mask {
-  background: radial-gradient(circle at 50% 50%, transparent 20%, #030712 85%);
+  background: radial-gradient(circle at 50% 50%, transparent 20%, #0b0f19 85%);
 }
 
 /* Glassmorphism Styles */
 .glass-panel {
-  background: rgba(8, 12, 28, 0.45);
+  background: rgba(13, 20, 48, 0.45);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.07);
